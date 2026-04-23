@@ -10,7 +10,9 @@ Projeto: Gerenciador de Tarefas com Dashboard
 
 Versão: 1.0.0
 Primeiro Nº Major - Modificações grandes de estrutura
+
 Segundo Nº Minor - Adição de novas funcionalidades, modificações menores
+
 Terceiro Nº Patch - Correções e mudanças (Fontes, cores, tamanhos, etc)
 
 Data: 2026-04-23
