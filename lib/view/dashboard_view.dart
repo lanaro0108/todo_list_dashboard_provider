@@ -72,10 +72,7 @@ Widget _cardDashboard({
         backgroundColor: color.withValues(alpha: 0.15),
         child: Icon(icon, color: color),
       ),
-      title: Text(
-        titulo,
-        style: TextStyle(fontSize: 24,),
-      ),
+      title: Text(titulo, style: TextStyle(fontSize: 24)),
       trailing: Text(value, style: TextStyle(fontSize: 24, color: color)),
     ),
   );
